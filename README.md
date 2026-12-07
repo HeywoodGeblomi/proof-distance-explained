@@ -1,5 +1,7 @@
 # How far apart are two proofs?
 
+> **Folded and archived.** This repository has been folded into [HeywoodGeblomi/proof-distance-lean](https://github.com/HeywoodGeblomi/proof-distance-lean), which is now the front door for this work. This repository is archived (read-only) and kept as the record; nothing in it was deleted or changed apart from this note.
+
 This is a plain-English note on a small experiment. The technical details live in a companion private repo, [proof-distance-lean](https://github.com/HeywoodGeblomi/proof-distance-lean). The idea comes from a preprint by Nikolaos Nikolaou, [*How Far Apart Are Two Proofs?*](https://arxiv.org/abs/2611.31811) (arXiv:2611.31811).
 
 ## The short version
